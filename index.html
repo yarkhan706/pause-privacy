@@ -3,67 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy · Pause: Mindful App Blocker</title>
-<meta name="description" content="Privacy policy for Pause: Mindful App Blocker, the calm Android app blocker. Pause collects no data; everything stays on your phone.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-  :root { --bg:#F2EDE3; --text:#1C1A17; --muted:#7A746B; --card:#F2EDE3; --hi:#FFFFFF; --shade:#C9BEAB; --sage:#9BD48A; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#171614; --text:#F2EDE3; --muted:#A39C90; --card:#1B1A17; --hi:#2A2825; --shade:#050505; } }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Hanken Grotesk", system-ui, sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:56px 24px 80px; }
-  .brand { display:flex; align-items:center; gap:12px; color:var(--muted); font-weight:600; }
-  .blob { width:28px; height:28px; border-radius:46% 54% 50% 50% / 52% 46% 54% 48%; background:radial-gradient(circle at 35% 30%, #D9F2C9, var(--sage) 55%, #5FAE63); }
-  h1 { font-size:clamp(36px, 7vw, 56px); line-height:1.02; letter-spacing:-0.02em; margin:24px 0 8px; }
-  .updated { color:var(--muted); margin:0 0 32px; }
-  .card { background:var(--card); border-radius:28px; padding:24px 28px; margin:20px 0; box-shadow:-6px -6px 14px var(--hi), 6px 6px 16px var(--shade); }
-  .lead { font-size:20px; font-weight:600; }
-  h2 { font-size:21px; margin:0 0 6px; }
-  p, ul { margin:0; } ul { padding-left:20px; } li + li { margin-top:6px; }
-  a { color:inherit; text-decoration-thickness:1px; text-underline-offset:3px; }
-  footer { color:var(--muted); font-size:15px; margin-top:40px; }
-</style>
+<title>Pause: Mindful App Blocker for Android</title>
+<meta name="description" content="Pause steps in before you scroll. Take one breath, then choose: not now, or for how long. Free on Google Play. No account, no ads.">
+<meta property="og:title" content="Breathe before you scroll.">
+<meta property="og:description" content="Pause is a calm app blocker for Android. Free to start, no account, no ads.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yarkhan706.github.io/pause-privacy/">
+<meta property="og:image" content="https://yarkhan706.github.io/pause-privacy/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://yarkhan706.github.io/pause-privacy/">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="hero">
+  <div class="top">
+    <span class="brand"><img src="assets/icon.png" alt="">Pause</span>
+    <a href="#plans">Free and Pro</a>
+  </div>
+  <h1>Breathe before you scroll.</h1>
+  <div class="intro">
+    <p>Pause steps in when you open a distracting app, and asks if you meant to.</p>
+    <div class="actions">
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.pause.blocker">Get it on Google Play</a>
+      <button class="button plain" id="try" type="button">Try one pause</button>
+    </div>
+  </div>
+  <div class="giant"><div data-blob="sage"></div></div>
+</header>
+
 <main>
-  <div class="brand"><span class="blob" aria-hidden="true"></span>Pause: Mindful App Blocker</div>
-  <h1>Privacy policy</h1>
-  <p class="updated">Last updated: December 11, 2026</p>
+  <section class="how" id="how">
+    <h2>You tap. It breathes. You choose.</h2>
+    <div class="steps">
+      <article class="step">
+        <img class="screen" src="assets/breathe.webp" width="720" height="1600" loading="lazy" alt="Pause showing a lilac blob, the words Breathe in, and 6 seconds left">
+        <div><h3>First, 8 quiet seconds</h3><p>Open an app you picked, and a blob breathes with you before you can scroll.</p></div>
+      </article>
+      <article class="step">
+        <img class="screen" src="assets/choose.webp" width="720" height="1600" loading="lazy" alt="Pause asking how long you want YouTube: 5, 10, 15, 30 minutes or type your own, with a large Not now button">
+        <div><h3>Then it’s up to you</h3><p>Say “Not now”, or pick how many minutes you want. Pause comes back when they run out.</p></div>
+      </article>
+    </div>
+  </section>
 
-  <div class="card"><p class="lead">Pause is built so that your information stays on your phone. It collects nothing and sends nothing anywhere.</p></div>
+  <section class="asks">
+    <h2>It knows what time it is.</h2>
+    <ul>
+      <li><span>Early morning</span><q>Starting the day with Instagram?</q></li>
+      <li><span>At work</span><q>What were you in the middle of?</q></li>
+      <li><span>3 in the afternoon</span><q>A five-minute walk beats a fifty-minute scroll.</q></li>
+      <li><span>After 11 at night</span><q>It’s late. Will this help you sleep?</q></li>
+      <li><span>Fifth visit today</span><q>Back again. What are you hoping to find?</q></li>
+    </ul>
+  </section>
 
-  <div class="card"><h2>What Pause collects</h2>
-  <p>Nothing. Pause has no account, no servers, no ads, no analytics and no tracking. The developer never receives any of your data.</p></div>
+  <section class="plans" id="plans">
+    <h2>Free for your three worst apps.</h2>
+    <div>
+      <h3>Free</h3>
+      <p class="price">$0, for as long as you like</p>
+      <ul>
+        <li>Pause up to 3 apps</li>
+        <li>Choose how long to open an app</li>
+        <li>Screen time for today and the last 7 days</li>
+        <li>Light and dark mode</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Pause Pro</h3>
+      <p class="price">$11.99 a year or $1.99 a month in the US. There’s a pay-once lifetime option too.</p>
+      <ul>
+        <li>Pause as many apps as you want</li>
+        <li>Focus hours for work, study or bedtime</li>
+        <li>A daily time limit for each app</li>
+        <li>Insights: time won back, streaks and patterns</li>
+        <li>Write your own questions for the blob</li>
+      </ul>
+    </div>
+    <div class="shots">
+      <figure><img class="screen" src="assets/insights.webp" width="720" height="1600" loading="lazy" alt="Insights screen with time won back and a 12-week calendar"><figcaption>Insights in Pro, shown with example data.</figcaption></figure>
+      <figure><img class="screen" src="assets/schedules.webp" width="720" height="1600" loading="lazy" alt="Schedules screen with focus hours and a daily limit for YouTube"><figcaption>Focus hours and daily limits in Pro.</figcaption></figure>
+    </div>
+  </section>
 
-  <div class="card"><h2>What Pause uses on your phone</h2>
-  <ul>
-    <li><strong>Which app is on screen and for how long</strong> (Android's Usage access). Pause uses this only on your phone, to know when to show the pause and to show you your own screen time.</li>
-    <li><strong>The list of apps installed on your phone</strong>, so you can choose which ones to pause.</li>
-    <li><strong>Display over other apps</strong>, so the breathing pause can appear on top of an app you chose to limit.</li>
-    <li><strong>Your choices and settings</strong> (paused apps, schedules, limits, your own blob questions, theme), stored on your phone.</li>
-  </ul>
-  <p style="margin-top:10px">None of this is sent anywhere by Pause.</p></div>
+  <section class="private">
+    <h2>What you scroll stays on your phone.</h2>
+    <p>Pause has no account, no ads and no tracking. We never see which apps you use or for how long. <a href="privacy.html">Read the privacy policy</a></p>
+  </section>
 
-  <div class="card"><h2>Backups</h2>
-  <p>If Android backup is switched on in your phone's settings, Android may include Pause's settings and screen-time history in your personal Google account backup, so they come back when you change phones. This is handled by Android and Google under your Google account, not by Pause. You can turn it off in Settings → System → Backup.</p></div>
-
-  <div class="card"><h2>Purchases</h2>
-  <p>Pause Pro is bought through Google Play. Google handles the payment; Pause only learns whether Pro is owned, so it can unlock it. See <a href="https://policies.google.com/privacy">Google's privacy policy</a> for how Google Play handles payments.</p></div>
-
-  <div class="card"><h2>Children</h2>
-  <p>Pause is not directed at children under 13 and collects no personal data from anyone.</p></div>
-
-  <div class="card"><h2>Deleting your data</h2>
-  <p>Uninstalling Pause deletes everything it stored on your phone. You can also clear it any time in Settings → Apps → Pause → Storage → Clear storage.</p></div>
-
-  <div class="card"><h2>Changes</h2>
-  <p>If this policy ever changes, the new version will be posted at this address with a new date.</p></div>
-
-  <div class="card"><h2>Contact</h2>
-  <p>Questions or requests? Email <a href="mailto:asfandyarkhan.dev@gmail.com">asfandyarkhan.dev@gmail.com</a>.</p></div>
-
-  <footer>Pause: Mindful App Blocker · Android · <a href="terms.html">Terms of Service</a></footer>
+  <section class="end">
+    <h2>Your next scroll can wait a breath.</h2>
+    <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.pause.blocker">Get it on Google Play</a></div>
+    <div class="crowd"><div data-blob="peach" data-mood="happy"></div><div data-blob="sky" data-mood="sleepy"></div><div data-blob="sage" data-mood="happy"></div><div data-blob="lilac"></div><div data-blob="butter" data-mood="happy"></div></div>
+  </section>
 </main>
+
+<footer>
+  <span>Pause: Mindful App Blocker, for Android</span>
+  <nav aria-label="Legal and contact">
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="https://www.instagram.com/pause.blocker/">Instagram</a>
+    <a href="mailto:asfandyarkhan.dev@gmail.com">Email</a>
+  </nav>
+</footer>
+
+<dialog id="pause" aria-label="One pause">
+  <div class="top"><span>Pause</span><button type="button" data-part="close">Close</button></div>
+  <div class="middle">
+    <p class="bubble" data-part="question"></p>
+    <div class="breather" data-part="blob"></div>
+    <h2 data-part="title" aria-live="polite"></h2>
+    <p data-part="hint"></p>
+  </div>
+  <div class="foot">
+    <span class="count" data-part="count" aria-hidden="true"></span>
+    <button class="button choice" type="button" data-part="no">Not now</button>
+    <button class="quiet choice" type="button" data-part="yes">Keep scrolling</button>
+    <a class="button get" data-part="get" href="https://play.google.com/store/apps/details?id=com.pause.blocker">Get it on Google Play</a>
+  </div>
+</dialog>
+
+<script src="blob.js"></script>
+<script src="pause.js"></script>
 </body>
 </html>
